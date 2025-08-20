@@ -14,6 +14,6 @@ Our mission is to deliver reliable, affordable, and secure technology support.
 - Cloud & Data Backup  
 
 ## 📞 Contact
-- Email: support@xtechsitsolutions.com  
-- Phone: +27-XXX-XXX-XXXX  
+- Email: xcu63@outlook.com  
+- Phone: +27-60-721-7749
 - Website: [X-TECHS IT Solutions](https://xc6310.github.io/xtechsitsolutions/)  
